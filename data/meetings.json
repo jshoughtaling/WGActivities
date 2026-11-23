@@ -1,118 +1,8 @@
 {
  "source": "https://www.ohdsi.org/upcoming-working-group-calls/",
- "source_updated": "2026-11-15",
- "fetched": "2026-11-18T19:50:22+00:00",
+ "source_updated": "2026-11-22",
+ "fetched": "2026-11-23T08:49:11+00:00",
  "meetings": [
-  {
-   "name": "Data2Evidence WG",
-   "wg": null,
-   "date": "2026-11-17",
-   "start": "2026-11-17T09:00:00-05:00",
-   "time_et": "9am",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "Common Data Model WG- VOCABULARY Subgroup",
-   "wg": "cdm-vocabulary",
-   "date": "2026-11-17",
-   "start": "2026-11-17T12:00:00-05:00",
-   "time_et": "12pm",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "Electronic Animal Health Records WG",
-   "wg": "animal-health",
-   "date": "2026-11-17",
-   "start": "2026-11-17T16:00:00-05:00",
-   "time_et": "4pm",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "Waveform WG",
-   "wg": "waveform",
-   "date": "2026-11-19",
-   "start": "2026-11-19T04:00:00-05:00",
-   "time_et": "4am",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "OMOP CDM Oncology- Vocabulary /Development Subgroup",
-   "wg": "oncology",
-   "date": "2026-11-19",
-   "start": "2026-11-19T09:00:00-05:00",
-   "time_et": "9am",
-   "note": null,
-   "platform": "teams",
-   "cancelled": true,
-   "cadence": "Meetings are traditionally scheduled for the 1st Thursday of the month at 1pm EST and the 3rd Thursday of the month at 9am ET MEETING IS CANCELLED"
-  },
-  {
-   "name": "Africa Chapter Meeting",
-   "wg": "africa",
-   "date": "2026-11-19",
-   "start": "2026-11-19T09:00:00-05:00",
-   "time_et": "9am",
-   "note": null,
-   "platform": "zoom",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "GIS-Geographic Information System WG Meeting",
-   "wg": "gis",
-   "date": "2026-11-19",
-   "start": "2026-11-19T10:00:00-05:00",
-   "time_et": "10am",
-   "note": "s are traditionally scheduled for every Thursday at 10am ET",
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": null
-  },
-  {
-   "name": "Evidence Network WG",
-   "wg": "evidence-network",
-   "date": "2026-11-19",
-   "start": "2026-11-19T10:30:00-05:00",
-   "time_et": "10:30am",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": "Meetings are traditionally scheduled for the third Thursday of each month at 10:30am ET"
-  },
-  {
-   "name": "HADES WG",
-   "wg": "hades",
-   "date": "2026-11-19",
-   "start": "2026-11-19T12:00:00-05:00",
-   "time_et": "12pm",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": "Meetings are traditionally scheduled for the third Thursday of each month at 12pm ET"
-  },
-  {
-   "name": "Education WG",
-   "wg": "education",
-   "date": "2026-11-20",
-   "start": "2026-11-20T10:30:00-05:00",
-   "time_et": "10:30am",
-   "note": null,
-   "platform": "teams",
-   "cancelled": false,
-   "cadence": "OMOP CDM Oncology WG: Genomic Subgroup Meeting: Tuesday, Nov. 24 at 9am ET (Meeting Link ) Meetings are traditionally scheduled for the 2nd and 4th Tuesdays of each month at 9am ET"
-  },
   {
    "name": "OpenEHR & OMOP Meeting",
    "wg": "openehr-omop",
@@ -134,6 +24,17 @@
    "platform": "teams",
    "cancelled": false,
    "cadence": "Meetings are traditionally scheduled for every other Tuesday at 10am ET"
+  },
+  {
+   "name": "Medical Imaging WG",
+   "wg": "medical-imaging",
+   "date": "2026-11-25",
+   "start": "2026-11-25T07:00:00-05:00",
+   "time_et": "7am",
+   "note": null,
+   "platform": "teams",
+   "cancelled": true,
+   "cadence": "Meetings are traditionally scheduled for every other Wednesday alternating between 7am and 7pm MEETING CANCELLED"
   },
   {
    "name": "Women of OHDSI (WoO) WG",
@@ -213,6 +114,17 @@
    "cadence": null
   },
   {
+   "name": "GIS-Geographic Information System WG Meeting",
+   "wg": "gis",
+   "date": "2026-11-26",
+   "start": "2026-11-26T10:00:00-05:00",
+   "time_et": "10am",
+   "note": null,
+   "platform": "teams",
+   "cancelled": true,
+   "cadence": null
+  },
+  {
    "name": "Perinatal & Reproductive Health WG",
    "wg": "perinatal-reproductive",
    "date": "2026-11-26",
@@ -268,15 +180,15 @@
    "cadence": null
   },
   {
-   "name": "Medical Imaging WG",
-   "wg": "medical-imaging",
-   "date": "2026-12-02",
-   "start": "2026-12-02T07:00:00-05:00",
-   "time_et": "7am",
+   "name": "Data2Evidence WG",
+   "wg": null,
+   "date": "2026-12-01",
+   "start": "2026-12-01T09:00:00-05:00",
+   "time_et": "9am",
    "note": null,
    "platform": "teams",
    "cancelled": false,
-   "cadence": "Meetings are traditionally scheduled for every other Wednesday alternating between 7am and 7pm"
+   "cadence": null
   },
   {
    "name": "Tidy R Programming with OMOP WG",
@@ -297,6 +209,17 @@
    "time_et": "4am",
    "note": null,
    "platform": "teams",
+   "cancelled": false,
+   "cadence": null
+  },
+  {
+   "name": "Africa Chapter Meeting",
+   "wg": "africa",
+   "date": "2026-12-03",
+   "start": "2026-12-03T09:00:00-05:00",
+   "time_et": "9am",
+   "note": null,
+   "platform": "zoom",
    "cancelled": false,
    "cadence": null
   },
@@ -488,6 +411,50 @@
    "cadence": "Meetings are traditionally scheduled for the 2nd Fridays of the month at 10pm or 11pm (summer) ET"
   },
   {
+   "name": "Common Data Model WG- VOCABULARY Subgroup",
+   "wg": "cdm-vocabulary",
+   "date": "2026-12-15",
+   "start": "2026-12-15T12:00:00-05:00",
+   "time_et": "12pm",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": null
+  },
+  {
+   "name": "Electronic Animal Health Records WG",
+   "wg": "animal-health",
+   "date": "2026-12-15",
+   "start": "2026-12-15T16:00:00-05:00",
+   "time_et": "4pm",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": null
+  },
+  {
+   "name": "OMOP CDM Oncology- Vocabulary /Development Subgroup",
+   "wg": "oncology",
+   "date": "2026-12-17",
+   "start": "2026-12-17T09:00:00-05:00",
+   "time_et": "9am",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": "Meetings are traditionally scheduled for the 1st Thursday of the month at 1pm EST and the 3rd Thursday of the month at 9am ET"
+  },
+  {
+   "name": "Evidence Network WG",
+   "wg": "evidence-network",
+   "date": "2026-12-17",
+   "start": "2026-12-17T10:30:00-05:00",
+   "time_et": "10:30am",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": "Meetings are traditionally scheduled for the third Thursday of each month at 10:30am ET"
+  },
+  {
    "name": "M edical Devices WG",
    "wg": null,
    "date": "2026-12-17",
@@ -497,6 +464,28 @@
    "platform": "teams",
    "cancelled": false,
    "cadence": "Meetings are traditionally scheduled for every 3 weeks on a Thursday alternating between 8am and 12pm ET"
+  },
+  {
+   "name": "HADES WG",
+   "wg": "hades",
+   "date": "2026-12-17",
+   "start": "2026-12-17T12:00:00-05:00",
+   "time_et": "12pm",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": "Meetings are traditionally scheduled for the third Thursday of each month at 12pm ET"
+  },
+  {
+   "name": "Education WG",
+   "wg": "education",
+   "date": "2026-12-18",
+   "start": "2026-12-18T10:30:00-05:00",
+   "time_et": "10:30am",
+   "note": null,
+   "platform": "teams",
+   "cancelled": false,
+   "cadence": null
   }
  ],
  "status": [
