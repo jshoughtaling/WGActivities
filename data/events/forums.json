@@ -1,181 +1,5 @@
 [
  {
-  "id": "post:67180",
-  "date": "2025-10-27",
-  "week": "2025-W44",
-  "wg": "cdm-vocabulary",
-  "source": "forums",
-  "type": "reply",
-  "title": "How to handle mapping for \"non-standard\" parent but \"standard\" child concept_id?",
-  "url": "https://forums.ohdsi.org/t/how-to-handle-mapping-for-non-standard-parent-but-standard-child-concept-id/24571/6",
-  "weight": 1
- },
- {
-  "id": "post:67182",
-  "date": "2025-10-27",
-  "week": "2025-W44",
-  "wg": "community",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "Weekly OHDSI Digest - October 27, 2025",
-  "url": "https://forums.ohdsi.org/t/weekly-ohdsi-digest-october-27-2025/24578/1",
-  "weight": 1
- },
- {
-  "id": "post:67185",
-  "date": "2025-10-28",
-  "week": "2025-W44",
-  "wg": "atlas-webapi",
-  "source": "forums",
-  "type": "reply",
-  "title": "Atlas/WebAPI Working Group Updates (New Meeting time)",
-  "url": "https://forums.ohdsi.org/t/atlas-webapi-working-group-updates-new-meeting-time/23102/5",
-  "weight": 1
- },
- {
-  "id": "post:67184",
-  "date": "2025-10-28",
-  "week": "2025-W44",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/314",
-  "weight": 1
- },
- {
-  "id": "post:67188",
-  "date": "2025-10-29",
-  "week": "2025-W44",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/316",
-  "weight": 1
- },
- {
-  "id": "post:67187",
-  "date": "2025-10-29",
-  "week": "2025-W44",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/315",
-  "weight": 1
- },
- {
-  "id": "post:67189",
-  "date": "2025-10-29",
-  "week": "2025-W44",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Need API access",
-  "url": "https://forums.ohdsi.org/t/need-api-access/18444/16",
-  "weight": 1
- },
- {
-  "id": "post:67198",
-  "date": "2025-10-30",
-  "week": "2025-W44",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/317",
-  "weight": 1
- },
- {
-  "id": "post:67196",
-  "date": "2025-10-30",
-  "week": "2025-W44",
-  "wg": "oncology",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "Basis of cancer diagnosis (Observation or Condition)?",
-  "url": "https://forums.ohdsi.org/t/basis-of-cancer-diagnosis-observation-or-condition/24584/1",
-  "weight": 1
- },
- {
-  "id": "post:67202",
-  "date": "2025-10-30",
-  "week": "2025-W44",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Non standard drug_concept_id mapped to standard concept with different concept_class",
-  "url": "https://forums.ohdsi.org/t/non-standard-drug-concept-id-mapped-to-standard-concept-with-different-concept-class/8207/7",
-  "weight": 1
- },
- {
-  "id": "post:67208",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "oncology",
-  "source": "forums",
-  "type": "reply",
-  "title": "Basis of cancer diagnosis (Observation or Condition)?",
-  "url": "https://forums.ohdsi.org/t/basis-of-cancer-diagnosis-observation-or-condition/24584/4",
-  "weight": 1
- },
- {
-  "id": "post:67207",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "oncology",
-  "source": "forums",
-  "type": "reply",
-  "title": "Basis of cancer diagnosis (Observation or Condition)?",
-  "url": "https://forums.ohdsi.org/t/basis-of-cancer-diagnosis-observation-or-condition/24584/3",
-  "weight": 1
- },
- {
-  "id": "post:67206",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "oncology",
-  "source": "forums",
-  "type": "reply",
-  "title": "Basis of cancer diagnosis (Observation or Condition)?",
-  "url": "https://forums.ohdsi.org/t/basis-of-cancer-diagnosis-observation-or-condition/24584/2",
-  "weight": 1
- },
- {
-  "id": "post:67205",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "phenotype",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "TAB Update: Concept Set Specification Draft Updated",
-  "url": "https://forums.ohdsi.org/t/tab-update-concept-set-specification-draft-updated/24591/1",
-  "weight": 1
- },
- {
-  "id": "post:67205",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "phenotype",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "TAB Update: Concept Set Specification Draft Updated",
-  "url": "https://forums.ohdsi.org/t/tab-update-concept-set-specification-draft-updated/24591/1",
-  "weight": 1
- },
- {
-  "id": "post:67209",
-  "date": "2025-10-31",
-  "week": "2025-W44",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Non standard drug_concept_id mapped to standard concept with different concept_class",
-  "url": "https://forums.ohdsi.org/t/non-standard-drug-concept-id-mapped-to-standard-concept-with-different-concept-class/8207/8",
-  "weight": 1
- },
- {
   "id": "post:67217",
   "date": "2025-11-03",
   "week": "2025-W45",
@@ -382,6 +206,17 @@
   "type": "topic_created",
   "title": "Tidy R programming book",
   "url": "https://forums.ohdsi.org/t/tidy-r-programming-book/24605/1",
+  "weight": 1
+ },
+ {
+  "id": "post:67237",
+  "date": "2025-11-05",
+  "week": "2025-W45",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Maven repository is down",
+  "url": "https://forums.ohdsi.org/t/maven-repository-is-down/24599/4",
   "weight": 1
  },
  {
@@ -715,17 +550,6 @@
   "weight": 1
  },
  {
-  "id": "post:67344",
-  "date": "2025-11-17",
-  "week": "2025-W47",
-  "wg": "gis",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "Guidance Needed on Modeling Geographic and Environmental Variables using the GIS Workgroup",
-  "url": "https://forums.ohdsi.org/t/guidance-needed-on-modeling-geographic-and-environmental-variables-using-the-gis-workgroup/24669/1",
-  "weight": 1
- },
- {
   "id": "post:67346",
   "date": "2025-11-17",
   "week": "2025-W47",
@@ -921,6 +745,17 @@
   "type": "topic_created",
   "title": "Weekly OHDSI Digest - November 24, 2025",
   "url": "https://forums.ohdsi.org/t/weekly-ohdsi-digest-november-24-2025/24711/1",
+  "weight": 1
+ },
+ {
+  "id": "post:67398",
+  "date": "2025-11-24",
+  "week": "2025-W48",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Help Request in MIMIC-IV to OMOP CDM conversion",
+  "url": "https://forums.ohdsi.org/t/help-request-in-mimic-iv-to-omop-cdm-conversion/19322/14",
   "weight": 1
  },
  {
@@ -1243,17 +1078,6 @@
   "weight": 1
  },
  {
-  "id": "post:67441",
-  "date": "2025-12-05",
-  "week": "2025-W49",
-  "wg": "cdm-vocabulary",
-  "source": "forums",
-  "type": "reply",
-  "title": "Issue in ICD10 to SNOMED mapping (C90)",
-  "url": "https://forums.ohdsi.org/t/issue-in-icd10-to-snomed-mapping-c90/24727/7",
-  "weight": 1
- },
- {
   "id": "post:67440",
   "date": "2025-12-05",
   "week": "2025-W49",
@@ -1460,6 +1284,17 @@
   "type": "reply",
   "title": "Is there a tool to extract raw data and load to REDCap or csv?",
   "url": "https://forums.ohdsi.org/t/is-there-a-tool-to-extract-raw-data-and-load-to-redcap-or-csv/9470/18",
+  "weight": 1
+ },
+ {
+  "id": "post:67483",
+  "date": "2025-12-14",
+  "week": "2025-W50",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "Duplicate concepts?",
+  "url": "https://forums.ohdsi.org/t/duplicate-concepts/24728/4",
   "weight": 1
  },
  {
@@ -1760,17 +1595,6 @@
   "weight": 1
  },
  {
-  "id": "post:67560",
-  "date": "2026-01-08",
-  "week": "2026-W02",
-  "wg": "hades",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "CohortDiagnostics Adding Additional Concept Codes Unexpectedly To Phenotype Definition?",
-  "url": "https://forums.ohdsi.org/t/cohortdiagnostics-adding-additional-concept-codes-unexpectedly-to-phenotype-definition/24813/1",
-  "weight": 1
- },
- {
   "id": "post:67557",
   "date": "2026-01-08",
   "week": "2026-W02",
@@ -2010,6 +1834,17 @@
   "type": "topic_created",
   "title": "Resources on SQL Query Standards for OMOP Compliance",
   "url": "https://forums.ohdsi.org/t/resources-on-sql-query-standards-for-omop-compliance/24848/1",
+  "weight": 1
+ },
+ {
+  "id": "post:67615",
+  "date": "2026-01-16",
+  "week": "2026-W03",
+  "wg": "community",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "MS Teams/Email issues",
+  "url": "https://forums.ohdsi.org/t/ms-teams-email-issues/24851/1",
   "weight": 1
  },
  {
@@ -2310,17 +2145,6 @@
   "weight": 1
  },
  {
-  "id": "post:67686",
-  "date": "2026-01-29",
-  "week": "2026-W05",
-  "wg": "phenotype",
-  "source": "forums",
-  "type": "reply",
-  "title": "OHDSI Phenotype workgroup updates",
-  "url": "https://forums.ohdsi.org/t/ohdsi-phenotype-workgroup-updates/20940/90",
-  "weight": 1
- },
- {
   "id": "post:67685",
   "date": "2026-01-29",
   "week": "2026-W05",
@@ -2538,6 +2362,17 @@
   "type": "reply",
   "title": "MS Teams/Email issues",
   "url": "https://forums.ohdsi.org/t/ms-teams-email-issues/24851/4",
+  "weight": 1
+ },
+ {
+  "id": "post:67725",
+  "date": "2026-02-03",
+  "week": "2026-W06",
+  "wg": "gaia-genai",
+  "source": "forums",
+  "type": "reply",
+  "title": "Seeking input on services that the OHDSI Study Agent will provide",
+  "url": "https://forums.ohdsi.org/t/seeking-input-on-services-that-the-ohdsi-study-agent-will-provide/24890/4",
   "weight": 1
  },
  {
@@ -2893,17 +2728,6 @@
   "weight": 1
  },
  {
-  "id": "post:67778",
-  "date": "2026-02-10",
-  "week": "2026-W07",
-  "wg": "gaia-genai",
-  "source": "forums",
-  "type": "reply",
-  "title": "Launching the Generative AI and Analytics in Healthcare Workgroup",
-  "url": "https://forums.ohdsi.org/t/launching-the-generative-ai-and-analytics-in-healthcare-workgroup/20794/21",
-  "weight": 1
- },
- {
   "id": "post:67785",
   "date": "2026-02-10",
   "week": "2026-W07",
@@ -3121,6 +2945,17 @@
   "type": "topic_created",
   "title": "Looking for partners for a colorectal cancer screening analysis",
   "url": "https://forums.ohdsi.org/t/looking-for-partners-for-a-colorectal-cancer-screening-analysis/24972/1",
+  "weight": 1
+ },
+ {
+  "id": "post:67827",
+  "date": "2026-02-16",
+  "week": "2026-W08",
+  "wg": "phenotype",
+  "source": "forums",
+  "type": "reply",
+  "title": "Phenotype Phebruary - Capr style!",
+  "url": "https://forums.ohdsi.org/t/phenotype-phebruary-capr-style/15853/11",
   "weight": 1
  },
  {
@@ -3432,17 +3267,6 @@
   "weight": 1
  },
  {
-  "id": "post:67899",
-  "date": "2026-02-24",
-  "week": "2026-W09",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/326",
-  "weight": 1
- },
- {
   "id": "post:67914",
   "date": "2026-02-25",
   "week": "2026-W09",
@@ -3718,6 +3542,17 @@
   "weight": 1
  },
  {
+  "id": "post:67948",
+  "date": "2026-03-02",
+  "week": "2026-W10",
+  "wg": "hades",
+  "source": "forums",
+  "type": "reply",
+  "title": "HADES development announcements",
+  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/327",
+  "weight": 1
+ },
+ {
   "id": "post:67955",
   "date": "2026-03-02",
   "week": "2026-W10",
@@ -3960,17 +3795,6 @@
   "weight": 1
  },
  {
-  "id": "post:67999",
-  "date": "2026-03-10",
-  "week": "2026-W11",
-  "wg": "gaia-genai",
-  "source": "forums",
-  "type": "reply",
-  "title": "Launching the Generative AI and Analytics in Healthcare Workgroup",
-  "url": "https://forums.ohdsi.org/t/launching-the-generative-ai-and-analytics-in-healthcare-workgroup/20794/22",
-  "weight": 1
- },
- {
   "id": "post:67998",
   "date": "2026-03-10",
   "week": "2026-W11",
@@ -4199,6 +4023,17 @@
   "type": "topic_created",
   "title": "CohortMethod PS Model Separation with Active Comparator New-User Designs — Best Practice for excludedCovariateConceptIds?",
   "url": "https://forums.ohdsi.org/t/cohortmethod-ps-model-separation-with-active-comparator-new-user-designs-best-practice-for-excludedcovariateconceptids/25118/1",
+  "weight": 1
+ },
+ {
+  "id": "post:68055",
+  "date": "2026-03-20",
+  "week": "2026-W12",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "MindMeetsMachines Vocabulary Edition @OHDSI EU Symposium",
+  "url": "https://forums.ohdsi.org/t/mindmeetsmachines-vocabulary-edition-ohdsi-eu-symposium/25056/6",
   "weight": 1
  },
  {
@@ -4510,17 +4345,6 @@
   "weight": 1
  },
  {
-  "id": "post:68121",
-  "date": "2026-03-30",
-  "week": "2026-W14",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/338",
-  "weight": 1
- },
- {
   "id": "post:68120",
   "date": "2026-03-30",
   "week": "2026-W14",
@@ -4760,6 +4584,17 @@
   "type": "reply",
   "title": "Accelerating OMOP Conversion with free LLM-Powered Tool – Looking for Test Users",
   "url": "https://forums.ohdsi.org/t/accelerating-omop-conversion-with-free-llm-powered-tool-looking-for-test-users/23953/20",
+  "weight": 1
+ },
+ {
+  "id": "post:68174",
+  "date": "2026-04-09",
+  "week": "2026-W15",
+  "wg": "phenotype",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Release of Phenelope - LLM Concept Set Builder",
+  "url": "https://forums.ohdsi.org/t/release-of-phenelope-llm-concept-set-builder/25204/1",
   "weight": 1
  },
  {
@@ -5016,17 +4851,6 @@
   "weight": 1
  },
  {
-  "id": "post:68223",
-  "date": "2026-04-16",
-  "week": "2026-W16",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "OHDSI Study Agent (development) demo with strategus",
-  "url": "https://forums.ohdsi.org/t/ohdsi-study-agent-development-demo-with-strategus/25006/4",
-  "weight": 1
- },
- {
   "id": "post:68222",
   "date": "2026-04-16",
   "week": "2026-W16",
@@ -5266,6 +5090,17 @@
   "type": "reply",
   "title": "Issue with SPL dosage/route concepts functioning as 'Classification' ancestors to RxNorm Ingredients",
   "url": "https://forums.ohdsi.org/t/issue-with-spl-dosage-route-concepts-functioning-as-classification-ancestors-to-rxnorm-ingredients/25261/3",
+  "weight": 1
+ },
+ {
+  "id": "post:68272",
+  "date": "2026-04-21",
+  "week": "2026-W17",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "Issue with SPL dosage/route concepts functioning as 'Classification' ancestors to RxNorm Ingredients",
+  "url": "https://forums.ohdsi.org/t/issue-with-spl-dosage-route-concepts-functioning-as-classification-ancestors-to-rxnorm-ingredients/25261/2",
   "weight": 1
  },
  {
@@ -5621,17 +5456,6 @@
   "weight": 1
  },
  {
-  "id": "post:68336",
-  "date": "2026-04-30",
-  "week": "2026-W18",
-  "wg": "themis",
-  "source": "forums",
-  "type": "reply",
-  "title": "EHR data to OMOP CDM Work Group",
-  "url": "https://forums.ohdsi.org/t/ehr-data-to-omop-cdm-work-group/5222/271",
-  "weight": 1
- },
- {
   "id": "post:68345",
   "date": "2026-05-01",
   "week": "2026-W18",
@@ -5871,6 +5695,17 @@
   "type": "reply",
   "title": "HADES development announcements",
   "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/343",
+  "weight": 1
+ },
+ {
+  "id": "post:68402",
+  "date": "2026-05-08",
+  "week": "2026-W19",
+  "wg": "hades",
+  "source": "forums",
+  "type": "reply",
+  "title": "HADES development announcements",
+  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/342",
   "weight": 1
  },
  {
@@ -6171,17 +6006,6 @@
   "weight": 1
  },
  {
-  "id": "post:68459",
-  "date": "2026-05-19",
-  "week": "2026-W21",
-  "wg": "cdm-vocabulary",
-  "source": "forums",
-  "type": "reply",
-  "title": "OMOP Vocabulary and diagnoses, laterality, ICD, SNOMED",
-  "url": "https://forums.ohdsi.org/t/omop-vocabulary-and-diagnoses-laterality-icd-snomed/24653/8",
-  "weight": 1
- },
- {
   "id": "post:68464",
   "date": "2026-05-20",
   "week": "2026-W21",
@@ -6289,6 +6113,17 @@
   "type": "topic_created",
   "title": "Can results schema be on a different database than cdm?",
   "url": "https://forums.ohdsi.org/t/can-results-schema-be-on-a-different-database-than-cdm/25406/1",
+  "weight": 1
+ },
+ {
+  "id": "post:68505",
+  "date": "2026-05-26",
+  "week": "2026-W22",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "PEPTIDE_LOCAL: proposed OMOP vocabulary for 12 therapeutic peptides without NDC/RxNorm — request for community feedback",
+  "url": "https://forums.ohdsi.org/t/peptide-local-proposed-omop-vocabulary-for-12-therapeutic-peptides-without-ndc-rxnorm-request-for-community-feedback/25408/4",
   "weight": 1
  },
  {
@@ -6754,17 +6589,6 @@
   "weight": 1
  },
  {
-  "id": "post:68558",
-  "date": "2026-06-02",
-  "week": "2026-W23",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Welcome to OHDSI! - Please introduce yourself",
-  "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1067",
-  "weight": 1
- },
- {
   "id": "post:68567",
   "date": "2026-06-03",
   "week": "2026-W23",
@@ -7004,6 +6828,17 @@
   "type": "reply",
   "title": "The Achilles scripts hang on analysis 117",
   "url": "https://forums.ohdsi.org/t/the-achilles-scripts-hang-on-analysis-117/23631/2",
+  "weight": 1
+ },
+ {
+  "id": "post:68646",
+  "date": "2026-06-15",
+  "week": "2026-W25",
+  "wg": "hades",
+  "source": "forums",
+  "type": "reply",
+  "title": "HADES development announcements",
+  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/348",
   "weight": 1
  },
  {
@@ -7293,17 +7128,6 @@
   "weight": 1
  },
  {
-  "id": "post:68706",
-  "date": "2026-06-23",
-  "week": "2026-W26",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Handling missing DRUG_STRENGTH rows in dose calculation",
-  "url": "https://forums.ohdsi.org/t/handling-missing-drug-strength-rows-in-dose-calculation/25527/4",
-  "weight": 1
- },
- {
   "id": "post:68713",
   "date": "2026-06-25",
   "week": "2026-W26",
@@ -7499,6 +7323,17 @@
   "type": "topic_created",
   "title": "[New Publication in JBI] ARKE: Framing Medical Ontologies as Cognitive Guardrails for LLM Agents in Radiology Standardization",
   "url": "https://forums.ohdsi.org/t/new-publication-in-jbi-arke-framing-medical-ontologies-as-cognitive-guardrails-for-llm-agents-in-radiology-standardization/25579/1",
+  "weight": 1
+ },
+ {
+  "id": "post:68761",
+  "date": "2026-07-02",
+  "week": "2026-W27",
+  "wg": "themis",
+  "source": "forums",
+  "type": "reply",
+  "title": "EHR data to OMOP CDM Work Group",
+  "url": "https://forums.ohdsi.org/t/ehr-data-to-omop-cdm-work-group/5222/273",
   "weight": 1
  },
  {
@@ -7832,17 +7667,6 @@
   "weight": 1
  },
  {
-  "id": "post:68847",
-  "date": "2026-07-13",
-  "week": "2026-W29",
-  "wg": "atlas-webapi",
-  "source": "forums",
-  "type": "reply",
-  "title": "Concept set critic for ATLAS/OMOP phenotypes — looking for feedback",
-  "url": "https://forums.ohdsi.org/t/concept-set-critic-for-atlas-omop-phenotypes-looking-for-feedback/25626/4",
-  "weight": 1
- },
- {
   "id": "post:68849",
   "date": "2026-07-13",
   "week": "2026-W29",
@@ -8016,6 +7840,17 @@
   "type": "reply",
   "title": "Welcome to OHDSI! - Please introduce yourself",
   "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1074",
+  "weight": 1
+ },
+ {
+  "id": "post:68927",
+  "date": "2026-07-24",
+  "week": "2026-W30",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Vocabulary WG meeting July 28 [August release]",
+  "url": "https://forums.ohdsi.org/t/vocabulary-wg-meeting-july-28-august-release/25712/1",
   "weight": 1
  },
  {
@@ -8360,17 +8195,6 @@
   "weight": 1
  },
  {
-  "id": "post:68978",
-  "date": "2026-08-03",
-  "week": "2026-W32",
-  "wg": "gaia-genai",
-  "source": "forums",
-  "type": "topic_created",
-  "title": "LLM tools for dirty death data",
-  "url": "https://forums.ohdsi.org/t/llm-tools-for-dirty-death-data/25746/1",
-  "weight": 1
- },
- {
   "id": "post:68977",
   "date": "2026-08-03",
   "week": "2026-W32",
@@ -8577,6 +8401,17 @@
   "type": "reply",
   "title": "Welcome to OHDSI! - Please introduce yourself",
   "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1079",
+  "weight": 1
+ },
+ {
+  "id": "post:69021",
+  "date": "2026-08-12",
+  "week": "2026-W33",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Dinutuximab ATC hierarchy stops at ATC 5th level in concept_ancestor table",
+  "url": "https://forums.ohdsi.org/t/dinutuximab-atc-hierarchy-stops-at-atc-5th-level-in-concept-ancestor-table/25775/1",
   "weight": 1
  },
  {
@@ -8910,17 +8745,6 @@
   "weight": 1
  },
  {
-  "id": "post:69084",
-  "date": "2026-08-24",
-  "week": "2026-W35",
-  "wg": "community",
-  "source": "forums",
-  "type": "reply",
-  "title": "Reminder- less than 10 Hyatt guestrooms left for Global Symposium",
-  "url": "https://forums.ohdsi.org/t/reminder-less-than-10-hyatt-guestrooms-left-for-global-symposium/25815/2",
-  "weight": 1
- },
- {
   "id": "post:69092",
   "date": "2026-08-24",
   "week": "2026-W35",
@@ -9149,6 +8973,17 @@
   "type": "reply",
   "title": "ICD10CM G23.1 maps to sibling SNOMED concept, unreachable from PSP ancestor via CONCEPT_ANCESTOR",
   "url": "https://forums.ohdsi.org/t/icd10cm-g23-1-maps-to-sibling-snomed-concept-unreachable-from-psp-ancestor-via-concept-ancestor/25861/4",
+  "weight": 1
+ },
+ {
+  "id": "post:69138",
+  "date": "2026-08-27",
+  "week": "2026-W35",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "ICD10CM G23.1 maps to sibling SNOMED concept, unreachable from PSP ancestor via CONCEPT_ANCESTOR",
+  "url": "https://forums.ohdsi.org/t/icd10cm-g23-1-maps-to-sibling-snomed-concept-unreachable-from-psp-ancestor-via-concept-ancestor/25861/3",
   "weight": 1
  },
  {
@@ -9460,17 +9295,6 @@
   "weight": 1
  },
  {
-  "id": "post:69233",
-  "date": "2026-09-03",
-  "week": "2026-W36",
-  "wg": "atlas-webapi",
-  "source": "forums",
-  "type": "reply",
-  "title": "Atlas3 Testing Workshop 8/13 to 9/3",
-  "url": "https://forums.ohdsi.org/t/atlas3-testing-workshop-8-13-to-9-3/25776/2",
-  "weight": 1
- },
- {
   "id": "post:69236",
   "date": "2026-09-03",
   "week": "2026-W36",
@@ -9699,6 +9523,17 @@
   "type": "reply",
   "title": "Translation from SNOMED topography codes to OMOP SNOMED concept id",
   "url": "https://forums.ohdsi.org/t/translation-from-snomed-topography-codes-to-omop-snomed-concept-id/24207/10",
+  "weight": 1
+ },
+ {
+  "id": "post:69331",
+  "date": "2026-09-15",
+  "week": "2026-W38",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "Translation from SNOMED topography codes to OMOP SNOMED concept id",
+  "url": "https://forums.ohdsi.org/t/translation-from-snomed-topography-codes-to-omop-snomed-concept-id/24207/9",
   "weight": 1
  },
  {
@@ -10010,17 +9845,6 @@
   "weight": 1
  },
  {
-  "id": "post:69406",
-  "date": "2026-09-24",
-  "week": "2026-W39",
-  "wg": "cdm-vocabulary",
-  "source": "forums",
-  "type": "reply",
-  "title": "Current alternatives to Usagi for scalable concept assignment?",
-  "url": "https://forums.ohdsi.org/t/current-alternatives-to-usagi-for-scalable-concept-assignment/26029/3",
-  "weight": 1
- },
- {
   "id": "post:69405",
   "date": "2026-09-24",
   "week": "2026-W39",
@@ -10150,6 +9974,17 @@
   "type": "reply",
   "title": "Welcome to OHDSI! - Please introduce yourself",
   "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1094",
+  "weight": 1
+ },
+ {
+  "id": "post:69454",
+  "date": "2026-09-28",
+  "week": "2026-W40",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "ATHENA Maintenance",
+  "url": "https://forums.ohdsi.org/t/athena-maintenance/4142/37",
   "weight": 1
  },
  {
@@ -10582,17 +10417,6 @@
   "weight": 1
  },
  {
-  "id": "post:69507",
-  "date": "2026-10-05",
-  "week": "2026-W41",
-  "wg": "hades",
-  "source": "forums",
-  "type": "reply",
-  "title": "HADES development announcements",
-  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/364",
-  "weight": 1
- },
- {
   "id": "post:69514",
   "date": "2026-10-05",
   "week": "2026-W41",
@@ -10755,6 +10579,17 @@
   "type": "reply",
   "title": "Welcome to OHDSI! - Please introduce yourself",
   "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1113",
+  "weight": 1
+ },
+ {
+  "id": "post:69569",
+  "date": "2026-10-08",
+  "week": "2026-W41",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Welcome to OHDSI! - Please introduce yourself",
+  "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1112",
   "weight": 1
  },
  {
@@ -11242,17 +11077,6 @@
   "weight": 1
  },
  {
-  "id": "post:69658",
-  "date": "2026-10-13",
-  "week": "2026-W42",
-  "wg": "unassigned",
-  "source": "forums",
-  "type": "reply",
-  "title": "Welcome to OHDSI! - Please introduce yourself",
-  "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1133",
-  "weight": 1
- },
- {
   "id": "post:69674",
   "date": "2026-10-14",
   "week": "2026-W42",
@@ -11360,6 +11184,17 @@
   "type": "reply",
   "title": "Welcome to OHDSI! - Please introduce yourself",
   "url": "https://forums.ohdsi.org/t/welcome-to-ohdsi-please-introduce-yourself/704/1136",
+  "weight": 1
+ },
+ {
+  "id": "post:69733",
+  "date": "2026-10-20",
+  "week": "2026-W43",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "Vocabulary WG meeting October 13 [Surveys]",
+  "url": "https://forums.ohdsi.org/t/vocabulary-wg-meeting-october-13-surveys/26034/2",
   "weight": 1
  },
  {
@@ -11649,17 +11484,6 @@
   "weight": 1
  },
  {
-  "id": "post:69856",
-  "date": "2026-11-04",
-  "week": "2026-W45",
-  "wg": "cdm-vocabulary",
-  "source": "forums",
-  "type": "reply",
-  "title": "Adding a calculated variable to MEASUREMENT",
-  "url": "https://forums.ohdsi.org/t/adding-a-calculated-variable-to-measurement/26272/3",
-  "weight": 1
- },
- {
   "id": "post:69851",
   "date": "2026-11-04",
   "week": "2026-W45",
@@ -11899,6 +11723,17 @@
   "type": "topic_created",
   "title": "How to model age in months in cohorts",
   "url": "https://forums.ohdsi.org/t/how-to-model-age-in-months-in-cohorts/26404/1",
+  "weight": 1
+ },
+ {
+  "id": "post:69907",
+  "date": "2026-11-11",
+  "week": "2026-W46",
+  "wg": "gis",
+  "source": "forums",
+  "type": "reply",
+  "title": "Adding LSOA to OMOP",
+  "url": "https://forums.ohdsi.org/t/adding-lsoa-to-omop/26351/2",
   "weight": 1
  },
  {
@@ -12218,6 +12053,248 @@
   "type": "reply",
   "title": "Extending OMOP for Physiological Time-Series Research and Inflammation-Related Mental Health",
   "url": "https://forums.ohdsi.org/t/extending-omop-for-physiological-time-series-research-and-inflammation-related-mental-health/26432/2",
+  "weight": 1
+ },
+ {
+  "id": "post:70021",
+  "date": "2026-11-23",
+  "week": "2026-W48",
+  "wg": "atlas-webapi",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Atlas / WebAPI WG meeting MOVED for December",
+  "url": "https://forums.ohdsi.org/t/atlas-webapi-wg-meeting-moved-for-december/26501/1",
+  "weight": 1
+ },
+ {
+  "id": "post:70019",
+  "date": "2026-11-23",
+  "week": "2026-W48",
+  "wg": "community",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Weekly OHDSI Digest - November 23, 2026",
+  "url": "https://forums.ohdsi.org/t/weekly-ohdsi-digest-november-23-2026/26499/1",
+  "weight": 1
+ },
+ {
+  "id": "post:70027",
+  "date": "2026-11-24",
+  "week": "2026-W48",
+  "wg": "atlas-webapi",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "Calculating and Visualizing Medication Deprescribing Trends",
+  "url": "https://forums.ohdsi.org/t/calculating-and-visualizing-medication-deprescribing-trends/26506/1",
+  "weight": 1
+ },
+ {
+  "id": "post:70026",
+  "date": "2026-11-24",
+  "week": "2026-W48",
+  "wg": "regional",
+  "source": "forums",
+  "type": "reply",
+  "title": "OHDSI Boston Node",
+  "url": "https://forums.ohdsi.org/t/ohdsi-boston-node/25954/10",
+  "weight": 1
+ },
+ {
+  "id": "post:70044",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "cdm",
+  "source": "forums",
+  "type": "reply",
+  "title": "ICU representation in VISIT_DETAIL: community input needed",
+  "url": "https://forums.ohdsi.org/t/icu-representation-in-visit-detail-community-input-needed/26369/4",
+  "weight": 1
+ },
+ {
+  "id": "post:70042",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "Methodology for Converting Source-To-Concept-Map to Concept/Concept_Relationship (2 billionaires)",
+  "url": "https://forums.ohdsi.org/t/methodology-for-converting-source-to-concept-map-to-concept-concept-relationship-2-billionaires/21190/13",
+  "weight": 1
+ },
+ {
+  "id": "post:70043",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Open-source extension to the OHDSI DQD for row-level data quality checking",
+  "url": "https://forums.ohdsi.org/t/open-source-extension-to-the-ohdsi-dqd-for-row-level-data-quality-checking/26246/15",
+  "weight": 1
+ },
+ {
+  "id": "post:70036",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Open-source extension to the OHDSI DQD for row-level data quality checking",
+  "url": "https://forums.ohdsi.org/t/open-source-extension-to-the-ohdsi-dqd-for-row-level-data-quality-checking/26246/14",
+  "weight": 1
+ },
+ {
+  "id": "post:70040",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Request for Collaborators: Data Quality Tools Characterisation",
+  "url": "https://forums.ohdsi.org/t/request-for-collaborators-data-quality-tools-characterisation/26430/2",
+  "weight": 1
+ },
+ {
+  "id": "post:70045",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Running ACHILLES with large postgres OMOP database",
+  "url": "https://forums.ohdsi.org/t/running-achilles-with-large-postgres-omop-database/26045/4",
+  "weight": 1
+ },
+ {
+  "id": "post:70046",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Best practices and study impact of adding medication dispensing records to DRUG_EXPOSURE",
+  "url": "https://forums.ohdsi.org/t/best-practices-and-study-impact-of-adding-medication-dispensing-records-to-drug-exposure/26353/2",
+  "weight": 1
+ },
+ {
+  "id": "post:70047",
+  "date": "2026-11-25",
+  "week": "2026-W48",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Community Survey: Does data standardization still matter in the era of foundation models?",
+  "url": "https://forums.ohdsi.org/t/community-survey-does-data-standardization-still-matter-in-the-era-of-foundation-models/25542/3",
+  "weight": 1
+ },
+ {
+  "id": "post:70059",
+  "date": "2026-11-26",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "How to download SNOMED CT UK clinical extension vocab?",
+  "url": "https://forums.ohdsi.org/t/how-to-download-snomed-ct-uk-clinical-extension-vocab/26524/3",
+  "weight": 1
+ },
+ {
+  "id": "post:70056",
+  "date": "2026-11-26",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "How to download SNOMED CT UK clinical extension vocab?",
+  "url": "https://forums.ohdsi.org/t/how-to-download-snomed-ct-uk-clinical-extension-vocab/26524/2",
+  "weight": 1
+ },
+ {
+  "id": "post:70055",
+  "date": "2026-11-26",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "topic_created",
+  "title": "How to download SNOMED CT UK clinical extension vocab?",
+  "url": "https://forums.ohdsi.org/t/how-to-download-snomed-ct-uk-clinical-extension-vocab/26524/1",
+  "weight": 1
+ },
+ {
+  "id": "post:70051",
+  "date": "2026-11-26",
+  "week": "2026-W48",
+  "wg": "regional",
+  "source": "forums",
+  "type": "reply",
+  "title": "OHDSI Boston Node",
+  "url": "https://forums.ohdsi.org/t/ohdsi-boston-node/25954/11",
+  "weight": 1
+ },
+ {
+  "id": "post:70050",
+  "date": "2026-11-26",
+  "week": "2026-W48",
+  "wg": "unassigned",
+  "source": "forums",
+  "type": "reply",
+  "title": "Best practices and study impact of adding medication dispensing records to DRUG_EXPOSURE",
+  "url": "https://forums.ohdsi.org/t/best-practices-and-study-impact-of-adding-medication-dispensing-records-to-drug-exposure/26353/3",
+  "weight": 1
+ },
+ {
+  "id": "post:70074",
+  "date": "2026-11-27",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "How to download SNOMED CT UK clinical extension vocab?",
+  "url": "https://forums.ohdsi.org/t/how-to-download-snomed-ct-uk-clinical-extension-vocab/26524/5",
+  "weight": 1
+ },
+ {
+  "id": "post:70069",
+  "date": "2026-11-27",
+  "week": "2026-W48",
+  "wg": "cdm-vocabulary",
+  "source": "forums",
+  "type": "reply",
+  "title": "How to download SNOMED CT UK clinical extension vocab?",
+  "url": "https://forums.ohdsi.org/t/how-to-download-snomed-ct-uk-clinical-extension-vocab/26524/4",
+  "weight": 1
+ },
+ {
+  "id": "post:70071",
+  "date": "2026-11-27",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Open-source extension to the OHDSI DQD for row-level data quality checking",
+  "url": "https://forums.ohdsi.org/t/open-source-extension-to-the-ohdsi-dqd-for-row-level-data-quality-checking/26246/17",
+  "weight": 1
+ },
+ {
+  "id": "post:70070",
+  "date": "2026-11-27",
+  "week": "2026-W48",
+  "wg": "data-quality",
+  "source": "forums",
+  "type": "reply",
+  "title": "Open-source extension to the OHDSI DQD for row-level data quality checking",
+  "url": "https://forums.ohdsi.org/t/open-source-extension-to-the-ohdsi-dqd-for-row-level-data-quality-checking/26246/16",
+  "weight": 1
+ },
+ {
+  "id": "post:70065",
+  "date": "2026-11-27",
+  "week": "2026-W48",
+  "wg": "hades",
+  "source": "forums",
+  "type": "reply",
+  "title": "HADES development announcements",
+  "url": "https://forums.ohdsi.org/t/hades-development-announcements/12293/371",
   "weight": 1
  }
 ]

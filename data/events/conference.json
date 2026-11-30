@@ -18871,7 +18871,7 @@
   "weight": 1,
   "wg": "gaia-genai",
   "type": "tutorial",
-  "title": "Complex Phenotyping at Scale with and without LLMs Using PhenotypeR",
+  "title": "Complex Phenotyping at Scale with and without LLMs Using PhenotypeR​",
   "url": "https://www.ohdsi.org/ohdsi2026-tutorials/",
   "section": null
  },
@@ -19495,7 +19495,7 @@
   "weight": 1,
   "wg": "phenotype",
   "type": "tutorial",
-  "title": "Complex Phenotyping at Scale with and without LLMs Using PhenotypeR",
+  "title": "Complex Phenotyping at Scale with and without LLMs Using PhenotypeR​",
   "url": "https://www.ohdsi.org/ohdsi2026-tutorials/",
   "section": null
  },
@@ -20972,7 +20972,19 @@
   "weight": 1,
   "wg": "evidence-network",
   "type": "regional_session",
-  "title": "Medical Imaging CDM in Action: Toward an Imaging Evidence Network",
+  "title": "Medical Imaging CDMr in Action: Toward an Imaging Evidence Network",
+  "url": "https://www.ohdsi.org/apac2026/"
+ },
+ {
+  "date": "2026-11-13",
+  "week": "2026-W46",
+  "source": "conference",
+  "event": "APAC Symposium 2026",
+  "region": "APAC",
+  "weight": 1,
+  "wg": "medical-devices",
+  "type": "regional_session",
+  "title": "Building a Multi-Institutional Medical Device CDM (MDV-CDM) and Its Real-World Application: A TAVR Case Study",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -20996,7 +21008,7 @@
   "weight": 1,
   "wg": "medical-imaging",
   "type": "regional_session",
-  "title": "Medical Imaging CDM in Action: Toward an Imaging Evidence Network",
+  "title": "Medical Imaging CDMr in Action: Toward an Imaging Evidence Network",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21020,19 +21032,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "AI in Real-World Evidence: Hype, Hope, or Necessity?",
-  "url": "https://www.ohdsi.org/apac2026/"
- },
- {
-  "date": "2026-11-13",
-  "week": "2026-W46",
-  "source": "conference",
-  "event": "APAC Symposium 2026",
-  "region": "APAC",
-  "weight": 1,
-  "wg": "regional",
-  "type": "regional_session",
-  "title": "AI-Based Cohort Creation",
+  "title": "AI-based Cohort Creation",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21056,7 +21056,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "Datathon orientation",
+  "title": "Collaborator Showcase: Lightning Talks",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21104,7 +21104,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "Leveraging OMOP CDM for Advanced RWE: Target Trial Emulation and Federated Learning in Multicenter Networks",
+  "title": "Leveraging OMOP-CDM for Advanced RWE: Target Trial Emulation and Federated Learning in Multi-Center Networks",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21188,7 +21188,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "OHDSI and OMOP Introduction",
+  "title": "OHDSI/OMOP Introduction",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21200,7 +21200,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "OMOP CDM as a National Healthcare Data Standard: A Payer’s Perspective from HIRA",
+  "title": "OMOP CDM as a National Healthcare Data Asset",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21212,7 +21212,7 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "Singapore Health Data",
+  "title": "Panel discussion: AI in Real-World Evidence: Hype, Hope, or Necessity?",
   "url": "https://www.ohdsi.org/apac2026/"
  },
  {
@@ -21224,7 +21224,19 @@
   "weight": 1,
   "wg": "regional",
   "type": "regional_session",
-  "title": "VALUE Study: A Global Characterisation Study of Valproate Utilisation and Exposure among Men and Women of Childbearing Age",
+  "title": "TRUST, Singapore Research Data Sharing Platform’s OMOP Journey (video)",
+  "url": "https://www.ohdsi.org/apac2026/"
+ },
+ {
+  "date": "2026-11-13",
+  "week": "2026-W46",
+  "source": "conference",
+  "event": "APAC Symposium 2026",
+  "region": "APAC",
+  "weight": 1,
+  "wg": "regional",
+  "type": "regional_session",
+  "title": "VALUE Study: A Global Characterisation Study of VALproate Utilisation and Exposure among Men and Women of Childbearing Age",
   "url": "https://www.ohdsi.org/apac2026/"
  }
 ]

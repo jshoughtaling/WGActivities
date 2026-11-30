@@ -3583,5 +3583,21 @@
   ],
   "slide_count": 5,
   "weight": 1
+ },
+ {
+  "date": "2026-11-24",
+  "week": "2026-W48",
+  "wg": "community",
+  "source": "calls",
+  "type": "community_call",
+  "title": "OHDSI 2026 Software Demo (Hoffmann, Weber, Kennedy)",
+  "url": "https://www.ohdsi.org/community-calls-2026/",
+  "video_ids": [
+   "QA_3Ruf5kyw",
+   "VHQ2IV8Yyt8",
+   "VKXRbVe9MJw"
+  ],
+  "slide_count": 3,
+  "weight": 1
  }
 ]
